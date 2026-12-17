@@ -1,0 +1,27 @@
+{
+  "name": "ハイフブツ｜配布物の一覧と渡しそびれ・回収の管理",
+  "short_name": "ハイフブツ",
+  "description": "配布物：題・どこから（学校・学年・PTA・市・その他）・配る日・だれに（全員／家庭に1枚＝長子だけ／希望者／特定の子）・枚数（予備）・回収（なし／あり：締め切り）・メモ。名簿：番号・氏名・長子（この学校に上の子がいない）・きょうだい（学級）",
+  "id": "/haifubutsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
